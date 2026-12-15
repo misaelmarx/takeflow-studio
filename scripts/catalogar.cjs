@@ -33,8 +33,20 @@ const registry = 'Sistema/ids.json'
 const ids = new Map(fs.existsSync(registry) ? JSON.parse(fs.readFileSync(registry)) : [])
 function catalog(dir,name,prefix,format) {
   const records = []
+  const index = 'Sistema/acervo/'+name+'.json'
+  const originals = new Map()
+  const variants = new Set()
+  if (fs.existsSync(index)) {
+    for (const entry of JSON.parse(fs.readFileSync(index,'utf8'))) {
+      const file = prefix==='F' ? dir+'/'+entry.arquivo : entry.arquivo
+      originals.set(file,entry)
+      for (const other of entry.formatos || []) variants.add(dir+'/'+other)
+      if (!ids.has(file) && ![...ids.values()].includes(entry.id)) ids.set(file,entry.id)
+    }
+  }
   let counter = Math.max(0,...[...ids.values()].filter(x=>x.startsWith(prefix)).map(x=>Number(x.slice(1))))
   for (const file of [...files(dir)].filter(f=>format.test(f)).sort()) {
+    if (variants.has(file) && !originals.has(file)) continue
     if (!ids.has(file)) ids.set(file,prefix+String(++counter).padStart(2,'0'))
     const item = {id:ids.get(file),arquivo:file,sha256:digest(file)}
     const base = path.parse(file).name
@@ -53,8 +65,13 @@ function catalog(dir,name,prefix,format) {
         item.creditoSha256=digest(credit)
       }
     }
-    records.push(item)
+    const original = originals.get(file)
+    if (original && original.sha256===item.sha256) {
+      const {credito,creditoSha256,...metadata} = original
+      records.push({...item,...metadata,id:item.id})
+    } else records.push(item)
   }
+  records.sort((a,b)=>Number(a.id.slice(1))-Number(b.id.slice(1)))
   fs.writeFileSync('Sistema/'+name+'.json',JSON.stringify(records,null,2)+'\n')
   console.log(records.length,name)
 }

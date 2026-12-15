@@ -7,7 +7,7 @@ Edite vídeos com o Codex usando seus próprios takes, referências e identidade
 ## Instale em três passos
 
 1. Instale o [Node.js 24](https://nodejs.org/) com npm. Confira se o Chrome ou o Edge está instalado.
-2. [Baixe o TakeFlow Studio em ZIP](https://github.com/misaelmarx/takeflow-studio/archive/refs/heads/main.zip) e extraia a pasta inteira, por exemplo em `C:\TakeFlow`.
+2. Escolha o [pacote completo com acervo](https://github.com/misaelmarx/takeflow-studio/releases/download/acervo-v1/TakeFlow-Studio-Completo.zip) ou a [versão leve](https://github.com/misaelmarx/takeflow-studio/archive/refs/heads/main.zip). Extraia o ZIP em uma pasta nova, por exemplo em `C:\TakeFlow`.
 3. Dê dois cliques em **instalar.cmd**. Aguarde a mensagem de conclusão e abra a pasta que contém esse arquivo no Codex.
 
 A instalação usa internet para baixar dependências e ferramentas. Você também pode instalar pelo PowerShell na raiz da pasta.
@@ -46,6 +46,8 @@ Veja [o guia de edição](docs/edicao.md) para instalar os opcionais, adicionar 
 
 ## Conteúdo e licença
 
-As pastas pessoais são criadas na instalação. Os takes, trabalhos de clientes, referências e pacotes particulares de músicas, efeitos e fontes do estúdio de origem ficam fora desta distribuição.
+O pacote completo inclui 8 referências, 76 músicas, 107 efeitos em WAV, as 3 coletâneas de efeitos, 76 estilos de fontes, arquivos compactados, catálogos, notas de estilo e 2 vídeos finalizados. Os originais da pasta 01 ficam de fora. A versão leve gera a biblioteca inicial na instalação. Use uma pasta nova para preservar os códigos de cada biblioteca.
+
+Consulte as licenças que acompanham cada recurso antes de usá-lo. Há fontes de uso pessoal e de demonstração. As músicas M66 a M72 incluem arquivos de atribuição. A disponibilidade para download não implica autorização para qualquer uso comercial.
 
 O código original está publicado sem licença por enquanto. Dependências, programas e fontes têm seus próprios termos. As licenças das fontes instaladas acompanham os arquivos na pasta 05. Confira os termos do [Remotion](https://www.remotion.dev/license) e dos recursos que usar em cada projeto.
