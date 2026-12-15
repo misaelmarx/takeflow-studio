@@ -1,0 +1,4 @@
+interface:
+  display_name: "TakeFlow Studio"
+  short_description: "Editar vídeos com referências, legendas e som"
+  default_prompt: "Use $master-video-editing para analisar minhas referências e editar os arquivos originais."

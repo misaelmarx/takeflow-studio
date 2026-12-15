@@ -1,0 +1,57 @@
+{
+  "width": 360,
+  "height": 640,
+  "fps": 30,
+  "clips": [
+    {
+      "file": "Sistema/teste/Ritmo.mp4",
+      "in": 18,
+      "frames": 30
+    },
+    {
+      "file": "Sistema/teste/Ritmo.mp4",
+      "in": 144,
+      "frames": 30,
+      "volume": 0.4
+    }
+  ],
+  "music": "03 - Músicas/Ritmo - 120 BPM.wav",
+  "musicVolume": 0.08,
+  "srt": "exemplo.srt",
+  "fonte": "Inter Variable",
+  "graphics": [
+    {
+      "type": "bars",
+      "at": 0,
+      "frames": 26,
+      "y": 0.49,
+      "color": "#ff4924"
+    },
+    {
+      "type": "wipe",
+      "at": 24,
+      "frames": 12,
+      "color": "#ff4924"
+    },
+    {
+      "type": "glitch",
+      "at": 35,
+      "frames": 24,
+      "text": "TAKEFLOW",
+      "y": 0.49,
+      "color": "#fff5d7"
+    }
+  ],
+  "effects": [
+    {
+      "file": "04 - Efeitos sonoros/Passagem.wav",
+      "at": 0.75,
+      "volume": 0.5
+    },
+    {
+      "file": "04 - Efeitos sonoros/Brilho.wav",
+      "at": 1,
+      "volume": 0.2
+    }
+  ]
+}
