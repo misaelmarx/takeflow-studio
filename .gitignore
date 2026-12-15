@@ -1,0 +1,43 @@
+# Apenas código, documentação e exemplos sintéticos.
+/01 - */
+/02 - */
+/03 - */
+/04 - */
+/05 - */
+/06 - */
+/07 - */*
+!/07 - */movimento.jsx
+/08 - */
+/Projetos/
+/Sistema/bin/
+/Sistema/cache/
+/Sistema/analises/
+/Sistema/public/
+/Sistema/projetos/
+/Sistema/fontes.json
+/Sistema/musicas.json
+/Sistema/teste/*
+!/Sistema/teste/exemplo.json
+!/Sistema/teste/exemplo.srt
+node_modules/
+*.mp4
+*.m4v
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.aac
+*.jpg
+*.png
+*.zip
+*.onnx
+*.log
+*.bin
+*.ttf
+*.otf
+*.woff*
+.env*
+__pycache__/
+.venv/
+.DS_Store
+Thumbs.db
